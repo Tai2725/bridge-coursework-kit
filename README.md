@@ -5,7 +5,7 @@ Trợ lý tiếng Việt cho sinh viên làm đồ án cầu đường và kết
 ## Cài lần đầu trên máy sinh viên
 
 1. Cài Git và một CLI. Đăng nhập bằng tài khoản của người dùng. [Codex CLI](https://learn.chatgpt.com/docs/developer-commands?surface=cli) · [Claude Code](https://code.claude.com/docs/en/quickstart)
-2. Dùng tài khoản GitHub đã được cấp quyền đọc repo. Mở PowerShell tại thư mục chứa bài tập và chạy các lệnh sau.
+2. Mở PowerShell tại thư mục chứa bài tập và chạy các lệnh sau. Bạn cũng có thể chọn **Code → Download ZIP** trên GitHub, giải nén rồi mở PowerShell trong thư mục có `setup-skills.ps1` để chạy bước cài skill.
 
    ```powershell
    git clone https://github.com/Tai2725/bridge-coursework-kit.git
