@@ -1,0 +1,14 @@
+/.agents/skills/
+/.claude/skills/
+/.claude/settings.local.json
+/.mcp.json
+/.codex/
+/inputs/
+/output/
+/.env*
+*.dwg
+*.dxf
+*.dwt
+*.bak
+*.dwl
+*.dwl2
